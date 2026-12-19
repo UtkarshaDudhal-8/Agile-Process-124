@@ -1,0 +1,11 @@
+# Project Title
+
+A brief, one-sentence description of what this project does and who it is for.
+
+## Features
+- Clean command-line interface
+- Modular structure ready for expansion
+- Zero external dependencies
+
+## Prerequisites
+- Python 3.8 or higher
